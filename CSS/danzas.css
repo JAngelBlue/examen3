@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black; /* amarillo fuerte */
+}
+
+/* Header superior */
+.top-header {
+    background-color: #a7a7a7;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border-style: solid;
+    margin: 5px;
+    border-radius: 10px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Banner */
+.banner {
+    background-color: #000000;
+    color: rgba(255, 255, 255, 0.689);
+    padding: 10px;
+    border-color: white;
+    border-style: solid;
+    border-radius: 10px;
+    margin: 5px;
+}
+.bannerimg{
+    border-radius: 10px;
+    width: 90%;
+}
+
+/* Contenido */
+.contenido {
+    color: white;
+    font-weight: bold;
+    text-align: left;
+    padding: 20px;
+    border-bottom: 4px solid black;
+}
+a{
+    color: white;
+    font-size: 15px;
+}
+table,td{
+    padding: 30px    ;
+}
+td{
+ border-style: solid;
+ margin: 5px;
+ border-radius: 20px;
+}
+
+/* Menu */
+.menu {
+    padding: 20px;
+    font-size: 10px;
+    color: rgb(123, 123, 123);
+}
+
+.menu h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.extras {
+    margin-top: 10px;
+    font-size: 14px;
+    color: blue;
+}
+
+.contenido{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+    margin-bottom:40px;
+}
+
+.formulario{
+    width:700px;
+    background:black;
+    border:3px solid white;
+    border-radius:15px;
+    padding:25px;
+    color:white;
+}
+
+.formulario h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.formulario label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="number"],
+.formulario input[type="email"],
+.formulario select,
+.formulario textarea{
+    width:100%;
+    padding:10px;
+    border:2px solid white;
+    background:black;
+    color:white;
+}
+
+.grupo{
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+.grupo label{
+    display:inline;
+    margin-right:15px;
+}
+
+.botones{
+    text-align:center;
+    margin-top:20px;
+}
+
+.botones button{
+    background:black;
+    color:white;
+    border:2px solid white;
+    padding:12px 25px;
+    margin:5px;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+.botones button:hover{
+    background:white;
+    color:black;
+}

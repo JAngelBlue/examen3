@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Examen</title>
+    <link rel="stylesheet" href="../CSS/danzas.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <center>
+            <h1>
+                Examen de Jhon Angel Quispe Quispe 
+            </h1> 
+
+        </center>
+    </header>
+
+    <section class="banner">
+        <center>
+        <img class="bannerimg" src="../Recursos/image_c352eab3.png" alt="">
+        </center>
+    </section>
+
+    <section class="contenido">
+
+    <form id="miFormulario" class="formulario">
+
+        <h2>Encuesta sobre las Danzas de La Paz</h2>
+
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" id="nombre">
+
+        <label for="edad">Edad</label>
+        <input type="number" id="edad">
+
+        <label for="correo">Correo Electrónico</label>
+        <input type="email" id="correo">
+
+        <label for="favorita">Danza Favorita</label>
+        <select id="favorita">
+            <option value="">Seleccione una opción</option>
+            <option>Morenada</option>
+            <option>Caporales</option>
+            <option>Diablada</option>
+            <option>Tinku</option>
+            <option>Llamerada</option>
+            <option>Kullawada</option>
+        </select>
+
+        <label>¿Qué danzas conoce?</label>
+
+        <div class="grupo">
+            <input type="checkbox" id="morenada">
+            <label for="morenada">Morenada</label>
+
+            <input type="checkbox" id="caporales">
+            <label for="caporales">Caporales</label>
+
+            <input type="checkbox" id="diablada">
+            <label for="diablada">Diablada</label>
+
+            <input type="checkbox" id="tinku">
+            <label for="tinku">Tinku</label>
+
+            <input type="checkbox" id="llamerada">
+            <label for="llamerada">Llamerada</label>
+        </div>
+
+        <label>
+            ¿Participó en alguna entrada folklórica?
+        </label>
+
+        <div class="grupo">
+            <input type="radio" name="entrada" id="si">
+            <label for="si">Sí</label>
+
+            <input type="radio" name="entrada" id="no">
+            <label for="no">No</label>
+        </div>
+
+        <label for="comentario">
+            ¿Qué representan las danzas paceñas para Bolivia?
+        </label>
+
+        <textarea id="comentario" rows="5"></textarea>
+
+        <div class="botones">
+            <button type="button" onclick="validarFormulario()">
+                Enviar Encuesta
+            </button>
+
+            <button type="reset">
+                Limpiar
+            </button>
+        </div>
+
+    </form>
+
+</section>
+
+<script src="../JS/danzas.js"></script>
+
+    <nav class="menu">
+        <center>
+            <table>
+                <tr>
+                    <td><a href="../index.html">Bienvenida</a></td>
+                    <td><a href="historia.html">Hsitoria</a></td>
+                    <td><a href="personajes.html">Persojanes</a></td>
+                    <td><a href="platos.html">Platos</a></td>
+                    <td><a href="danzas.html">Danzas</a></td>
+                    
+                </tr>
+            </table>
+        </nav>
+    </nav>
+
+</body>
+</html>
